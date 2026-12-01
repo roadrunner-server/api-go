@@ -2,7 +2,7 @@ module github.com/roadrunner-server/api-go/v6
 
 go 1.27
 
-toolchain go1.27.2
+toolchain go1.27.4
 
 require (
 	go.temporal.io/api v1.64.4
