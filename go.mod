@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	go.temporal.io/api v1.64.5
+	go.temporal.io/api v1.64.6
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
