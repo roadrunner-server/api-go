@@ -22,7 +22,7 @@ generate:
 	buf generate proto/api/roadrunner/api
 
 clean:
-	rm -rf applogger centrifugo common http jobs kv lock service status temporal websockets
+	rm -rf applogger centrifugo common http jobs kv lock redis service status temporal websockets
 
 regenerate: clean generate
 
